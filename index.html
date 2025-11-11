@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa & Estilo - Hogar y Moda con Elegancia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-home"></i>
+                </div>
+                <div class="logo-text">Casa <span>&</span> Estilo</div>
+            </div>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#ropa">Ropa</a></li>
+                    <li><a href="#zapatos">Zapatos</a></li>
+                    <li><a href="#hogar">Hogar</a></li>
+                    <li><a href="#ofertas">Ofertas</a></li>
+                    <li><a href="#reservar">Reservar Cita</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            
+            <a href="https://wa.me/584245469701" class="whatsapp-btn">
+                <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container hero-content">
+            <h1>Tu hogar y tu estilo, en un solo lugar.</h1>
+            <p>Descubre la perfecta combinación entre moda y confort para tu vida diaria y tu hogar.</p>
+            <a href="#reservar" class="cta-btn">Reserva tu cita en tienda</a>
+        </div>
+    </section>
+
+
+    <!-- Productos Ropa -->
+    <section class="products" id="ropa">
+        <div class="container">
+            <h2 class="section-title">Nuestra Colección de Ropa</h2>
+            
+            <!-- Subcategorías Ropa -->
+            <div class="subcategories">
+                <button class="subcategory-btn active" data-category="mujer">Ropa de Mujer</button>
+                <button class="subcategory-btn" data-category="hombre">Ropa de Hombre</button>
+                <button class="subcategory-btn" data-category="ninos">Ropa Infantil</button>
+                <button class="subcategory-btn" data-category="accesorios">Accesorios</button>
+            </div>
+            
+            <!-- Ropa de Mujer -->
+            <div class="products-grid subcategory-content active" id="mujer">
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1485231183945-fffde7cb39a5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1180&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Vestido Elegante Negro</h3>
+                        <div class="product-price">$89.99</div>
+                        <p class="product-description">Vestido de noche elegante en color negro, perfecto para ocasiones especiales.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Vestido%20Elegante%20Negro%20por%20$89.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Blusa de Seda Beige</h3>
+                        <div class="product-price">$45.50</div>
+                        <p class="product-description">Blusa de seda natural en tono beige, ideal para el trabajo o eventos casuales.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20la%20Blusa%20de%20Seda%20Beige%20por%20$45.50" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1582418702059-97ebafb35d09?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1115&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Falda Elegante</h3>
+                        <div class="product-price">$59.99</div>
+                        <p class="product-description">Falda midi elegante en color negro, perfecta para looks formales.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20la%20Falda%20Elegante%20por%20$59.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1036&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Suéter de Lana Verde</h3>
+                        <div class="product-price">$65.00</div>
+                        <p class="product-description">Suéter de lana merino en tono verde esmeralda, perfecto para el invierno.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Suéter%20de%20Lana%20Verde%20por%20$65.00" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ropa de Hombre -->
+            <div class="products-grid subcategory-content" id="hombre">
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1593030103066-0093718efeb9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1160&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Camisa Formal Blanca</h3>
+                        <div class="product-price">$49.99</div>
+                        <p class="product-description">Camisa de vestir en algodón premium, ideal para ocasiones formales.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20la%20Camisa%20Formal%20Blanca%20por%20$49.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=987&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Pantalón de Vestir</h3>
+                        <div class="product-price">$79.99</div>
+                        <p class="product-description">Pantalón de vestir clásico en color gris, corte moderno y elegante.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Pantalón%20de%20Vestir%20por%20$79.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1556821840-3a63f95609a7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=987&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Chaqueta de Cuero</h3>
+                        <div class="product-price">$199.99</div>
+                        <p class="product-description">Chaqueta de cuero genuino, estilo biker, disponible en tallas S-XXL.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20la%20Chaqueta%20de%20Cuero%20por%20$199.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Jeans Clásicos</h3>
+                        <div class="product-price">$59.99</div>
+                        <p class="product-description">Jeans de corte regular en color azul oscuro, cómodos y versátiles.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20los%20Jeans%20Clásicos%20por%20$59.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ropa Infantil -->
+            <div class="products-grid subcategory-content" id="ninos">
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1519457431-44ccd64a579b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1035&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Conjunto Infantil Niña</h3>
+                        <div class="product-price">$29.99</div>
+                        <p class="product-description">Conjunto de falda y blusa para niñas, disponible en varios colores.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Conjunto%20Infantil%20Niña%20por%20$29.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1519457431-44ccd64a579b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1035&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Pijama Infantil</h3>
+                        <div class="product-price">$24.99</div>
+                        <p class="product-description">Pijama de algodón suave con estampados divertidos para niños.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20la%20Pijama%20Infantil%20por%20$24.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1519457431-44ccd64a579b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1035&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Abrigo Infantil</h3>
+                        <div class="product-price">$45.00</div>
+                        <p class="product-description">Abrigo cálido para niños, ideal para temporada de frío.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Abrigo%20Infantil%20por%20$45.00" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1519457431-44ccd64a579b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1035&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Vestido de Fiesta</h3>
+                        <div class="product-price">$39.99</div>
+                        <p class="product-description">Vestido elegante para ocasiones especiales, disponible en varios colores.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Vestido%20de%20Fiesta%20por%20$39.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Accesorios -->
+            <div class="products-grid subcategory-content" id="accesorios">
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1584917865442-de89df76afd3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1035&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Bolso de Cuero</h3>
+                        <div class="product-price">$89.99</div>
+                        <p class="product-description">Bolso de cuero genuino, diseño elegante y espacioso.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Bolso%20de%20Cuero%20por%20$89.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1584917865442-de89df76afd3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1035&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Cinturón de Cuero</h3>
+                        <div class="product-price">$29.99</div>
+                        <p class="product-description">Cinturón de cuero genuino, disponible en varios colores y tallas.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Cinturón%20de%20Cuero%20por%20$29.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1584917865442-de89df76afd3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1035&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Bufanda de Lana</h3>
+                        <div class="product-price">$24.99</div>
+                        <p class="product-description">Bufanda de lana merino, suave y cálida, perfecta para invierno.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20la%20Bufanda%20de%20Lana%20por%20$24.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1584917865442-de89df76afd3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1035&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Gafas de Sol</h3>
+                        <div class="product-price">$49.99</div>
+                        <p class="product-description">Gafas de sol con protección UV, diseño moderno y elegante.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20las%20Gafas%20de%20Sol%20por%20$49.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos Zapatos -->
+    <section class="products" id="zapatos">
+        <div class="container">
+            <h2 class="section-title">Nuestra Colección de Zapatos</h2>
+            
+            <!-- Subcategorías Zapatos -->
+            <div class="subcategories">
+                <button class="subcategory-btn active" data-category="mujer-zapatos">Zapatos de Mujer</button>
+                <button class="subcategory-btn" data-category="hombre-zapatos">Zapatos de Hombre</button>
+                <button class="subcategory-btn" data-category="deportivos">Deportivos</button>
+                <button class="subcategory-btn" data-category="casuales">Casuales</button>
+            </div>
+            
+            <!-- Zapatos de Mujer -->
+            <div class="products-grid subcategory-content active" id="mujer-zapatos">
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1542280756-74b2f55e73ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Tacones Dorados</h3>
+                        <div class="product-price">$79.99</div>
+                        <p class="product-description">Elegantes tacones en color dorado con detalle de strass, altura 10cm.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20los%20Tacones%20Dorados%20por%20$79.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1543163521-1bf539c55dd2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1180&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Botines de Cuero</h3>
+                        <div class="product-price">$99.99</div>
+                        <p class="product-description">Botines de cuero genuino, tacón medio, perfectos para otoño.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20los%20Botines%20de%20Cuero%20por%20$99.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1098&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Bailarinas Elegantes</h3>
+                        <div class="product-price">$45.00</div>
+                        <p class="product-description">Bailarinas de cuero suave, perfectas para el día a día.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20las%20Bailarinas%20Elegantes%20por%20$45.00" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1575537302964-96f9276999e5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Sandalias de Verano</h3>
+                        <div class="product-price">$39.99</div>
+                        <p class="product-description">Sandalias cómodas y frescas, ideales para temporada de calor.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20las%20Sandalias%20de%20Verano%20por%20$39.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Zapatos de Hombre -->
+            <div class="products-grid subcategory-content" id="hombre-zapatos">
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1098&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Zapatos Oxford</h3>
+                        <div class="product-price">$129.99</div>
+                        <p class="product-description">Zapatos formales Oxford en cuero negro, perfectos para eventos.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20los%20Zapatos%20Oxford%20por%20$129.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1098&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Mocasines de Cuero</h3>
+                        <div class="product-price">$95.00</div>
+                        <p class="product-description">Mocasines elegantes de cuero genuino, disponibles en varios colores.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20los%20Mocasines%20de%20Cuero%20por%20$95.00" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1575537302964-96f9276999e5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Botas de Cuero Marrón</h3>
+                        <div class="product-price">$120.00</div>
+                        <p class="product-description">Botas de cuero en color marrón, ideales para el otoño e invierno.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20las%20Botas%20de%20Cuero%20Marrón%20por%20$120.00" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1098&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Zapatos de Vestir</h3>
+                        <div class="product-price">$89.99</div>
+                        <p class="product-description">Zapatos de vestir clásicos en color negro, perfectos para la oficina.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20los%20Zapatos%20de%20Vestir%20por%20$89.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Zapatos Deportivos -->
+            <div class="products-grid subcategory-content" id="deportivos">
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Zapatillas Deportivas</h3>
+                        <div class="product-price">$89.99</div>
+                        <p class="product-description">Zapatillas deportivas ultraligeras con tecnología de amortiguación avanzada.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20las%20Zapatillas%20Deportivas%20por%20$89.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Zapatillas Running</h3>
+                        <div class="product-price">$119.99</div>
+                        <p class="product-description">Zapatillas especializadas para running, con máximo soporte y comodidad.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20las%20Zapatillas%20Running%20por%20$119.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Zapatillas Gym</h3>
+                        <div class="product-price">$79.99</div>
+                        <p class="product-description">Zapatillas ideales para entrenamiento en gimnasio, suela antideslizante.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20las%20Zapatillas%20Gym%20por%20$79.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Zapatillas Trekking</h3>
+                        <div class="product-price">$139.99</div>
+                        <p class="product-description">Zapatillas para senderismo, resistentes al agua y con excelente tracción.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20las%20Zapatillas%20Trekking%20por%20$139.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Zapatos Casuales -->
+            <div class="products-grid subcategory-content" id="casuales">
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1098&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Zapatos Casuales</h3>
+                        <div class="product-price">$69.99</div>
+                        <p class="product-description">Zapatos casuales cómodos, perfectos para el día a día.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20los%20Zapatos%20Casuales%20por%20$69.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1098&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Alpargatas</h3>
+                        <div class="product-price">$34.99</div>
+                        <p class="product-description">Alpargatas cómodas y frescas, ideales para verano.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20las%20Alpargatas%20por%20$34.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1098&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Mocasines Casuales</h3>
+                        <div class="product-price">$59.99</div>
+                        <p class="product-description">Mocasines casuales en diversos colores, cómodos y versátiles.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20los%20Mocasines%20Casuales%20por%20$59.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1098&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Zapatos de Lona</h3>
+                        <div class="product-price">$44.99</div>
+                        <p class="product-description">Zapatos de lona casuales, ligeros y cómodos para uso diario.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20los%20Zapatos%20de%20Lona%20por%20$44.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos Hogar -->
+    <section class="products" id="hogar">
+        <div class="container">
+            <h2 class="section-title">Productos para el Hogar</h2>
+            
+            <!-- Subcategorías Hogar -->
+            <div class="subcategories">
+                <button class="subcategory-btn active" data-category="dormitorio">Dormitorio</button>
+                <button class="subcategory-btn" data-category="bano">Baño</button>
+                <button class="subcategory-btn" data-category="cocina">Cocina</button>
+                <button class="subcategory-btn" data-category="decoracion">Decoración</button>
+            </div>
+            
+            <!-- Dormitorio -->
+            <div class="products-grid subcategory-content active" id="dormitorio">
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=958&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Cobija de Algodón Beige</h3>
+                        <div class="product-price">$45.99</div>
+                        <p class="product-description">Cobija suave de algodón 100% en tono beige, tamaño queen.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20la%20Cobija%20de%20Algodón%20Beige%20por%20$45.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Juego de Sábanas de Lino</h3>
+                        <div class="product-price">$89.99</div>
+                        <p class="product-description">Juego de sábanas de lino natural, incluye funda y sábana bajera.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Juego%20de%20Sábanas%20de%20Lino%20por%20$89.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Almohadas Memory Foam</h3>
+                        <div class="product-price">$35.00</div>
+                        <p class="product-description">Almohadas ergonómicas con memory foam, mejoran la calidad del sueño.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20las%20Almohadas%20Memory%20Foam%20por%20$35.00" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=958&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Edredón Nórdico</h3>
+                        <div class="product-price">$129.99</div>
+                        <p class="product-description">Edredón nórdico premium, cálido y ligero, disponible en varios diseños.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Edredón%20Nórdico%20por%20$129.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Baño -->
+            <div class="products-grid subcategory-content" id="bano">
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=958&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Set de Toallas de Baño</h3>
+                        <div class="product-price">$55.50</div>
+                        <p class="product-description">Set de toallas de algodón egipcio, incluye toalla, toallón y paño.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Set%20de%20Toallas%20de%20Baño%20por%20$55.50" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=958&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Alfombrilla de Baño</h3>
+                        <div class="product-price">$24.99</div>
+                        <p class="product-description">Alfombrilla de baño absorbente y suave, disponible en varios colores.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20la%20Alfombrilla%20de%20Baño%20por%20$24.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=958&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Juego de Cortina de Baño</h3>
+                        <div class="product-price">$39.99</div>
+                        <p class="product-description">Cortina de baño con forro, resistente al agua y de fácil limpieza.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Juego%20de%20Cortina%20de%20Baño%20por%20$39.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=958&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Organizador de Baño</h3>
+                        <div class="product-price">$29.99</div>
+                        <p class="product-description">Organizador de baño con múltiples compartimentos, ideal para almacenamiento.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Organizador%20de%20Baño%20por%20$29.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cocina -->
+            <div class="products-grid subcategory-content" id="cocina">
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=958&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Juego de Utensilios</h3>
+                        <div class="product-price">$49.99</div>
+                        <p class="product-description">Juego completo de utensilios de cocina en acero inoxidable.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Juego%20de%20Utensilios%20por%20$49.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=958&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Set de Sartenes</h3>
+                        <div class="product-price">$79.99</div>
+                        <p class="product-description">Set de sartenes antiadherentes de alta calidad, diferentes tamaños.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Set%20de%20Sartenes%20por%20$79.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=958&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Mantel de Cocina</h3>
+                        <div class="product-price">$29.99</div>
+                        <p class="product-description">Mantel de cocina resistente a las manchas, fácil de limpiar.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Mantel%20de%20Cocina%20por%20$29.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=958&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Organizador de Despensa</h3>
+                        <div class="product-price">$34.99</div>
+                        <p class="product-description">Organizador para despensa con contenedores herméticos.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Organizador%20de%20Despensa%20por%20$34.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Decoración -->
+            <div class="products-grid subcategory-content" id="decoracion">
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=958&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Lámpara de Mesa</h3>
+                        <div class="product-price">$45.99</div>
+                        <p class="product-description">Lámpara de mesa moderna con base de cerámica y pantalla de lino.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20la%20Lámpara%20de%20Mesa%20por%20$45.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=958&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Cuadro Decorativo</h3>
+                        <div class="product-price">$39.99</div>
+                        <p class="product-description">Cuadro decorativo abstracto en marco de madera, varios tamaños.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Cuadro%20Decorativo%20por%20$39.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=958&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Jarrón de Cerámica</h3>
+                        <div class="product-price">$34.99</div>
+                        <p class="product-description">Jarrón de cerámica artesanal, diseño moderno y elegante.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Jarrón%20de%20Cerámica%20por%20$34.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=958&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Cojines Decorativos</h3>
+                        <div class="product-price">$24.99</div>
+                        <p class="product-description">Set de cojines decorativos en diversos colores y texturas.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20los%20Cojines%20Decorativos%20por%20$24.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ofertas -->
+    <section class="offers" id="ofertas">
+        <div class="container">
+            <h2 class="section-title">Ofertas Especiales</h2>
+            
+            <div class="offer-banner">
+                <h2>¡Hasta 50% de Descuento!</h2>
+                <p>Aprovecha nuestras ofertas de temporada en productos seleccionados</p>
+                <a href="#ropa" class="cta-btn">Ver Ofertas</a>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1036&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Suéter de Lana - OFERTA</h3>
+                        <div class="product-price"><s>$65.00</s> $32.50</div>
+                        <p class="product-description">Suéter de lana merino en oferta especial por tiempo limitado.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20el%20Suéter%20de%20Lana%20en%20oferta%20por%20$32.50" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1542280756-74b2f55e73ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Tacones Dorados - OFERTA</h3>
+                        <div class="product-price"><s>$79.99</s> $39.99</div>
+                        <p class="product-description">Elegantes tacones dorados con 50% de descuento esta semana.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20los%20Tacones%20Dorados%20en%20oferta%20por%20$39.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=958&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Cobija Beige - OFERTA</h3>
+                        <div class="product-price"><s>$45.99</s> $22.99</div>
+                        <p class="product-description">Cobija de algodón en oferta especial por liquidación de stock.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20la%20Cobija%20Beige%20en%20oferta%20por%20$22.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80');"></div>
+                    <div class="product-content">
+                        <h3>Zapatillas - OFERTA</h3>
+                        <div class="product-price"><s>$89.99</s> $62.99</div>
+                        <p class="product-description">Zapatillas deportivas con 30% de descuento por cambio de temporada.</p>
+                        <a href="https://wa.me/584245469701?text=Hola,%20estoy%20interesado%20en%20las%20Zapatillas%20Deportivas%20en%20oferta%20por%20$62.99" class="buy-btn">Comprar por WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reserva de Citas -->
+    <section class="appointment" id="reservar">
+        <div class="container">
+            <h2 class="section-title">Reserva tu Cita Personalizada</h2>
+            <div class="appointment-container">
+                <div class="appointment-info">
+                    <h2>Vive la experiencia Casa & Estilo</h2>
+                    <p>Nuestros asesores de estilo te ayudarán a encontrar las piezas perfectas para tu guardarropa y hogar. Disfruta de una atención personalizada en un ambiente exclusivo.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> Asesoramiento personalizado de estilo</li>
+                        <li><i class="fas fa-check-circle"></i> Previsualización de nuevas colecciones</li>
+                        <li><i class="fas fa-check-circle"></i> Descuentos exclusivos para citas programadas</li>
+                        <li><i class="fas fa-check-circle"></i> Servicio de catering durante tu visita</li>
+                    </ul>
+                </div>
+                
+                <div class="appointment-form">
+                    <form id="appointmentForm">
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Teléfono</label>
+                            <input type="tel" id="phone" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="date">Fecha preferida</label>
+                            <input type="date" id="date" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="time">Hora preferida</label>
+                            <input type="time" id="time" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="reason">Motivo de la visita</label>
+                            <select id="reason" class="form-control" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="ropa">Asesoramiento de ropa</option>
+                                <option value="zapatos">Calzado</option>
+                                <option value="hogar">Artículos para el hogar</option>
+                                <option value="completo">Asesoramiento completo</option>
+                            </select>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Reservar Cita</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <div class="contact-container">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="contact-name">Nombre</label>
+                            <input type="text" id="contact-name" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-email">Correo electrónico</label>
+                            <input type="email" id="contact-email" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" rows="5" class="form-control" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Enviar Mensaje</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+                    <div class="contact-details">
+                        <p><i class="fas fa-map-marker-alt"></i> Av. Principal, Centro Comercial El Dorado, Local 12</p>
+                        <p><i class="fas fa-phone"></i> +58-04245469701</p>
+                        <p><i class="fas fa-envelope"></i> info@casayestilo.com</p>
+                        <p><i class="fas fa-clock"></i> Lunes a Sábado: 9:00 AM - 7:00 PM</p>
+                    </div>
+                    
+                    <h3>Síguenos en redes sociales</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-logo">Casa <span>&</span> Estilo</div>
+                <div class="footer-contact">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>+58-04245469701</span>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>Diseño desarrollado por <a href="https://ingmariadelmar.rf.gd" target="_blank">la Ing. María del Mar Torres</a> | Contáctame por <a href="https://wa.me/584245469701" class="whatsapp-link">WhatsApp</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/584245469701" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

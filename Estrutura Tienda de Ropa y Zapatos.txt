@@ -1,0 +1,8 @@
+proyecto-casa-estilo/
+│
+├── index.html
+├── styles.css
+├── script.js
+└── assets/
+    ├── images/
+    └── icons/
